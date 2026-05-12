@@ -1,0 +1,17 @@
+meta:
+  owner: PIRAHNA123112
+  project: gay
+  name: video-call-server
+  description: WebSocket сервер для видеозвонков
+  
+build:
+  builder: docker
+  dockerfile: Dockerfile
+  
+run:
+  persistence: false
+  port: 3000
+  health_check_path: /health
+  
+domains:
+  - domain: gay.amvera.ru
